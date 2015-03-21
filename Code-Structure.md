@@ -1,9 +1,9 @@
 #### Offline-Client
 * `ucty.bin` (integrated offline map and display code)
-* `http://$server/ucty-online.js` (can access the OSM API and provide a big map)
+* `http://$server/ucty-online.js` (can access the `OSM API` and provide a big map)
 
 ##### Communication between offline and online code
-ucty.js could `XHR` the online code and then `eval` it. Yes, `eval` is evil and everything, but then it would run in the same namespace as `ucty.js` without any additional code.
+`ucty.bin` could `XHR` the online code and then `eval` it. Yes, `eval` is evil and everything, but then it would run in the same namespace as `ucty.js` without any additional code.
 
 Online code calls offline functions, where it makes sense - and vice versa.
 
