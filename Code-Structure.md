@@ -7,6 +7,6 @@
 
 Online code calls offline functions, where it makes sense - and vice versa.
 
-#### Online-Client (second device, that followed the QR code)
-* ucty.js and ucty-online.js uglyfied into one JS script
+#### Online-Client (second device, that followed the `QR`)
+* `ucty.js` and `ucty-online.js` uglyfied into one JS script
 * glue code that only displays the coordinates when clicking somewhere
