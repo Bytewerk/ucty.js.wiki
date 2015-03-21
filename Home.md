@@ -1,1 +1,1 @@
-Welcome to the ucty.js wiki!
+Welcome to the ucty.js wiki! Check out the page navigation on the right side.
